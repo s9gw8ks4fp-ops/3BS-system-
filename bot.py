@@ -57,4 +57,3 @@ if __name__ == "__main__":
     print("البوت السحابي السريع يعمل الآن...")
     bot.skip_pending = True
     bot.infinity_polling(timeout=10, long_polling_timeout=5)
-
